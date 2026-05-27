@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor/IDE folders
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies & Environment
+node_modules/
+.env
+.env.local
+.env.production
+
+# Build/Output folders
+dist/
+build/
+.cache/
+*.log
+
+# Temporary files
+temp/
+tmp/
+*.tmp
